@@ -1,4 +1,5 @@
 # Dotnet-core
 This is my first Git Repository
 <br>
-Author -Atharva Gondhalekar
+Author -Atharva Gondhalekar(Dotnet-core)
+git
